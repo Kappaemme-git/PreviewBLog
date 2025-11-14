@@ -1,0 +1,127 @@
+body{
+
+    background-image:url(images/pattern-background-desktop.svg) ;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-color:#e0e8ff;
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin:0;
+    padding: 20px;
+
+
+}
+
+.order-summary-card{
+    background-color: white;
+    border-radius: 20px;
+
+    max-width: 450px;
+    width: 100%;
+
+    overflow: hidden;
+    text-align: center;
+}
+
+
+.card-hero{
+    width: 100%;
+    display: block;
+}
+
+.card-content{
+    padding: 50px;
+
+}
+
+.card-content h2{
+    color:#1f2f56;
+    font-size: 30px;
+    font-weight: 900;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.card-content p{
+
+    color:gray;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.plan-box{
+
+    display:flex;
+    align-items: center;
+    background-color: #f8f9fe;
+
+    border-radius: 12px;
+    margin-bottom: 30px;
+    padding: 20px;
+}
+
+.plan-icon{
+
+    width: 50px;
+    height: 50px;
+
+}
+
+.plan-details {
+    text-align: left; 
+    margin-left: 20px;
+    margin-right: auto; 
+}
+.plan-details strong {
+    color: #1f2f56;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.plan-details span {
+    color: #7280a7; 
+    display: block; 
+    margin-top: 5px;
+}
+
+.plane-change-link{
+    color:#3829e0;
+    font-weight: bold;
+    font-size: 14px;
+    
+
+}
+
+
+
+
+.btn1{
+    display: block;
+    width: 100%;
+    background-color: #3829e0;
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;   
+
+    padding: 15px;
+    border-radius: 12px;
+
+   margin-bottom: 25px;
+
+   box-shadow: 0 10px 20px rgba(56, 41, 224, 0.25);
+
+}
+
+.btn2{
+    color:#7280a7;
+    font-weight: bold;
+    font-size: 15px;
+
+
+
+}
